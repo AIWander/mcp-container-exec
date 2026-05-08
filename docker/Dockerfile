@@ -31,7 +31,7 @@ RUN curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | \
     rustc --version && cargo --version
 
 # ---- Non-root user ----
-RUN useradd -m -u 1000 -s /bin/bash coder
+RUN useradd -m -u 1001 -s /bin/bash coder
 
 # ---- Workspace ----
 RUN mkdir -p /workspace && chown coder:coder /workspace
